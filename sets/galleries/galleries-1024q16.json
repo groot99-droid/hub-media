@@ -1,0 +1,86 @@
+{
+ "set": "galleries",
+ "preset": "lot_galleries",
+ "project": "Look Over There",
+ "scene": "galleries",
+ "kind": "interior",
+ "conditions": {
+  "time": "Look Over There",
+  "sky": "light baked from the refined set",
+  "fog": "none",
+  "rain": "none",
+  "wind": "calm",
+  "storm": "False"
+ },
+ "sky": [
+  0.5571767927405913,
+  0.6351359893449186,
+  0.9012681552570373
+ ],
+ "fog": {
+  "density": 0,
+  "colour": [
+   0,
+   0,
+   0
+  ]
+ },
+ "rain": false,
+ "gain": 1,
+ "wind": 0,
+ "eye": 1.65,
+ "body": true,
+ "rise": 0.36,
+ "spawns": [
+  {
+   "name": "RF_Cam_Entrance",
+   "position": [
+    4.6,
+    10,
+    1.65
+   ],
+   "yaw": -1.5708
+  },
+  {
+   "name": "RF_Cam_Detail",
+   "position": [
+    -3.2,
+    8.4,
+    1.65
+   ],
+   "yaw": -1.0517
+  },
+  {
+   "name": "RF_Cam_Group",
+   "position": [
+    0,
+    12.6,
+    1.65
+   ],
+   "yaw": 0
+  },
+  {
+   "name": "RF_Cam_Wide",
+   "position": [
+    -5.2,
+    -5.2,
+    1.65
+   ],
+   "yaw": 0.4029
+  }
+ ],
+ "objects": 14,
+ "triangles": 218382,
+ "atlases": 13,
+ "atlas_px": 2048,
+ "baked_megapixels": 54.5,
+ "glb": "galleries-1024q16.glb",
+ "packed": {
+  "texture_size": 1024,
+  "position_bits": 16,
+  "bytes": 2237568,
+  "brotli_bytes": 1597353,
+  "source_bytes": 9607848,
+  "recipe": "meshopt, webp, no simplify"
+ }
+}

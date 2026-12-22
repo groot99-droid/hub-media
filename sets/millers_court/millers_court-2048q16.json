@@ -1,0 +1,90 @@
+{
+ "set": "millers_court_13",
+ "preset": "night_fog",
+ "conditions": {
+  "time": "night",
+  "sky": "overcast",
+  "fog": "thick",
+  "rain": "none",
+  "wind": "calm",
+  "storm": "False"
+ },
+ "sky": [
+  0.003,
+  0.004,
+  0.006
+ ],
+ "fog": {
+  "density": 0,
+  "colour": [
+   0.3,
+   0.25,
+   0.16
+  ]
+ },
+ "rain": false,
+ "gain": 1.1,
+ "wind": 0,
+ "eye": 1.65,
+ "body": true,
+ "rise": 0.18,
+ "spawns": [
+  {
+   "name": "CAM_MILLERS2_Door",
+   "position": [
+    1.35,
+    1.6,
+    1.6
+   ],
+   "yaw": -2.3823
+  },
+  {
+   "name": "CAM_MILLERS2_Bed",
+   "position": [
+    -1.35,
+    0.95,
+    1.5
+   ],
+   "yaw": 2.184
+  },
+  {
+   "name": "CAM_MILLERS2_Window",
+   "position": [
+    -1,
+    2.75,
+    1.45
+   ],
+   "yaw": 2.6885
+  },
+  {
+   "name": "CAM_MILLERS2_DoorWall",
+   "position": [
+    -1.2,
+    -1.2,
+    1.5
+   ],
+   "yaw": 0.6249
+  },
+  {
+   "name": "CAM_MILLERS2_Fireplace",
+   "position": [
+    0.9,
+    -0.2,
+    1.4
+   ],
+   "yaw": -1.4621
+  }
+ ],
+ "objects": 8,
+ "triangles": 361056,
+ "baked_megapixels": 100.7,
+ "glb": "millers_court-2048q16.glb",
+ "packed": {
+  "texture_size": 2048,
+  "position_bits": 16,
+  "bytes": 4902232,
+  "brotli_bytes": 3918799,
+  "source_bytes": 17270840,
+  "recipe": "meshopt, webp, no simplify"
+ }
+}
